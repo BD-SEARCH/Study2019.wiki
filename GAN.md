@@ -1,6 +1,7 @@
 # Self-Attention Generative Adversarial Networks
 
 Paper: https://arxiv.org/pdf/1805.08318.pdf
+
 Github Repo: https://github.com/heykeetae/Self-Attention-GAN
 
 * 전형적인 GAN의 한계를, Attention Map을 이용해 극복하는 방법을 제시한 논문
