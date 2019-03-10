@@ -13,5 +13,5 @@ paper: https://arxiv.org/abs/1707.02581
 Github: https://imatge-upc.github.io/retrieval-2017-cam/
 
 * CAM을 이용해 Image Retrival을 더 잘 할 수 있는 방법을 제안한 논문.
-* class별로 가중치를 구한 뒤, 정규화된 CAM 값에 곱하고 Sum-Pooling을 통해 k차원 feature 벡터로 변환한다.
-
+* class별로 inverse channel sparsity에 따라 정규화된 CAM을 Sum-Pooling을 이용해서 k차원 feature 벡터로 변환한다.
+* 이 방법으로 이미지 feature를 추출하면 image retrival 성능이 향상된다
