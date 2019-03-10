@@ -12,4 +12,6 @@ paper: https://arxiv.org/abs/1707.02581
 
 Github: https://imatge-upc.github.io/retrieval-2017-cam/
 
-* CAM의 출력값을 이용해서 Image Retrival을 하는 방식 제안.
+* CAM을 이용해 Image Retrival을 더 잘 할 수 있는 방법을 제안한 논문.
+* class별로 가중치를 구한 뒤, 정규화된 CAM 값에 곱하고 Sum-Pooling을 통해 k차원 feature 벡터로 변환한다.
+
