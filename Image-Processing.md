@@ -3,5 +3,13 @@
 paper: https://arxiv.org/abs/1512.04150
 
 * 기존 CNN 모델이 이미지 feature의 위치 정보를 무시하고 동작하던 문제를 해결한 논문.
-* 기존 CNN 모델의 feature layer에 channel 수가 class 개수인 CNN layer를 추가해서, 각각의 channel을 Class Activation Map(CAM)으로 사용하는 방법 제안. 각각의 CAM을 GAP(Global Average Pooling)하여 classification에 사용.
+* 기존 CNN 모델의 feature layer에 channel 수가 class 개수인 CNN layer를 추가해서, 각각의 channel을 _Class Activation Map(CAM)_으로 사용하는 방법 제안. 각각의 CAM을 _GAP(Global Average Pooling_)하여 classification에 사용.
 * VGGNet, GoogleNet 등에 CAM을 적용했을 때, 원래 VGGNet이나 GoogleNet에 비해 classification error는 조금 증가했다. 그러나 localization 단계에선, [이전 논문](https://arxiv.org/pdf/1312.6034.pdf)에 비해 localization error가 감소했다.
+
+## Class-Weighted Convolutional Features for Visual Instance Search
+
+paper: https://arxiv.org/abs/1707.02581
+
+Github: https://imatge-upc.github.io/retrieval-2017-cam/
+
+* CAM의 출력값을 이용해서 Image Retrival을 하는 방식 제안.
