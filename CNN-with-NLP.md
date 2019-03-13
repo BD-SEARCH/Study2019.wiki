@@ -1,4 +1,4 @@
-## Convolutional Neural Networks for Sentence Classification
+## [Convolutional Neural Networks for Sentence Classification](https://github.com/BD-SEARCH/Study2019/wiki/non-abbreviation-paper#convolutional-neural-networks-for-sentence-classification)
 
 paper : [link](http://www.people.fas.harvard.edu/~yoonkim/data/sent-cnn.pdf)
 
