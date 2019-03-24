@@ -27,3 +27,14 @@ Github: https://github.com/lwwang/Two_branch_network
 * 같은 category에 속한 이미지끼리/텍스트끼리 거리를 좁히는 "structure preservation"을 위한 Loss Function 사용
 * Image-to-text, text-to-image retrieval의 accuracy 향상
 
+
+# Learning Deep Structure-Preserving Image-Text Embeddings
+
+Paper: https://arxiv.org/abs/1511.06078
+
+Github: https://github.com/lwwang/Two_branch_network
+
+* Linear projection & nonlinear activation function으로 구성된 two-branch neural network를 이용해 image와 text의 join embedding을 학습하는 방법 제안
+* Canonical Correlation Anaslysis, Ranking Loss, 딥러닝을 기반으로 한 join embedding을 시도한 논문이 있었음.
+* 같은 category에 속한 이미지 벡터 간/텍스트 벡터 간의 거리가 가까워야 한다는 것을 의미하는 "structure-preserving constraints"를 제안.
+* 기존 모델에 비해 더 나은 결과를 보여주었음.
