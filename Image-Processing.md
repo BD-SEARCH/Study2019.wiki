@@ -15,3 +15,15 @@ Github: https://imatge-upc.github.io/retrieval-2017-cam/
 * CAM을 이용해 Image Retrival을 더 잘 할 수 있는 방법을 제안한 논문.
 * class별로 inverse channel sparsity에 따라 정규화된 CAM을 Sum-Pooling을 이용해서 k차원 feature 벡터로 변환한다.
 * 이 방법으로 이미지 feature를 추출하면 image retrival 성능이 향상된다
+
+
+## Learning Deep Structure-Preserving Image-Text Embeddings
+
+Paper: https://arxiv.org/abs/1511.06078
+
+Github: https://github.com/lwwang/Two_branch_network
+
+* Linear Projection과 nonlinear activation function으로 구성된 two-branch neural network를 이용하여, image와 text의 join embedding을 학습하는 방법 제안
+* 같은 category에 속한 이미지끼리/텍스트끼리 거리를 좁히는 "structure preservation"을 위한 Loss Function 사용
+* Image-to-text, text-to-image retrieval의 accuracy 향상
+
