@@ -28,7 +28,7 @@ Github: https://github.com/lwwang/Two_branch_network
 * Image-to-text, text-to-image retrieval의 accuracy 향상
 
 
-# Learning Deep Structure-Preserving Image-Text Embeddings
+## Learning Deep Structure-Preserving Image-Text Embeddings
 
 Paper: https://arxiv.org/abs/1511.06078
 
