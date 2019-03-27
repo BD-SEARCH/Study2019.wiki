@@ -33,3 +33,9 @@ paper: https://arxiv.org/abs/1801.06287
 - 절반 이상의 kernel이 단 하나의 class를 분류하기 위한 kernel이었고, 나머지는 여러 class를 분류하기 위한 generic kernel이었다. Generic kernel의 일부는 문법적 특성, 나머지는 n-gram 쌍의 일반적인 topic을 추출하기 위한 kernel이었다. Generic kernel은 두 번째 layer에 더 많았다.
 - Activation Value를 기반으로 kernel 간의 correlation(상관관계)을 비교해 보니, 두 번째 layer의 kernel끼리의 correlation이 더 높았다. 한 kernel에 대해서 correlation이 각각 높지만, 서로 간의 correlation이 낮은 bridge kernel은 두 번째 layer에 더 많았다.
 - 위와 같은 방법으로 TextCNN의 kernel 출력 값의 의미를 이해할 수 있으면 TextCNN 모델을 분석하는데 도움이 될 것이다.
+
+## Distributed Representations of Sentences and Documents
+
+paper: [link](https://arxiv.org/abs/1405.4053)
+
+(Doc2Vec)
