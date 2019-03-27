@@ -22,3 +22,14 @@ paper : [link](https://www.researchgate.net/publication/329609677_Multi-channel_
 - 형태소, 음절, 자소를 기준으로 문장을 분리해 각자 다른 conv layer에 통과시키는 Multichannel CNN 제안
 - OOV(Out of Vocabulary) 문제 가지는 형태소 기반 CNN 문제점을 대폭 해결
 - 구어체 문장, 오타 포함하는 문장에서 효과가 큼 -> 부정 감성 분류 성능이 높아진다 (부정 글에 구어체, 합성어 많기 때문)
+
+
+## What Does a TextCNN Learn?
+
+paper: https://arxiv.org/abs/1801.06287
+
+- layer가 2층, window가 3/4/5인 TextCNN으로 구현한 Sentence classifier 모델의 kernel이 가지는 의미를 분석한 모델
+- kernel activation에 top-3 sensitive한 n-gram 쌍이 속한 class, 또는 문법적 특성을 비교하면서 kernel의 의미를 추정하였다.
+- 절반 이상의 kernel이 단 하나의 class를 분류하기 위한 kernel이었고, 나머지는 여러 class를 분류하기 위한 generic kernel이었다. Generic kernel의 일부는 문법적 특성, 나머지는 n-gram 쌍의 일반적인 topic을 추출하기 위한 kernel이었다. Generic kernel은 두 번째 layer에 더 많았다.
+- Activation Value를 기반으로 kernel 간의 correlation(상관관계)을 비교해 보니, 두 번째 layer의 kernel끼리의 correlation이 더 높았다. 한 kernel에 대해서 correlation이 각각 높지만, 서로 간의 correlation이 낮은 bridge kernel은 두 번째 layer에 더 많았다.
+- 위와 같은 방법으로 TextCNN의 kernel 출력 값의 의미를 이해할 수 있으면 TextCNN 모델을 분석하는데 도움이 될 것이다.
