@@ -50,3 +50,7 @@ paper: https://arxiv.org/abs/1704.03470
 ## Why do deep convolutional networks generalize so poorly to small image transformations?
 
 paper: https://arxiv.org/abs/1805.12177
+
+한국어 해설: https://norman3.github.io/papers/docs/poor_convolution_network.html
+
+- 현대 CNN 모델(vgg, resnet 등)은 stride 때문에 sampling 이론에 위배되어 이미지 변형에 취약하다는 점을 소개한 논문
