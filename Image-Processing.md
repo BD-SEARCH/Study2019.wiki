@@ -46,3 +46,7 @@ paper: https://arxiv.org/abs/1704.03470
 * Two-branck neural network를 기반으로 한 임베딩을 통해, Image-Text 매칭을 수행하는 방법 제안
 * 텍스트/이미지 임베딩 벡터를 element-size product하고, FC layer를 통과시키는 모델로, logistic loss 이용
 * 기존 방법에 비해 Image-Text retrival 성능이 향상되었다.
+
+## Why do deep convolutional networks generalize so poorly to small image transformations?
+
+paper: https://arxiv.org/abs/1805.12177
