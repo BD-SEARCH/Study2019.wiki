@@ -54,3 +54,5 @@ paper: https://arxiv.org/abs/1805.12177
 한국어 해설: https://norman3.github.io/papers/docs/poor_convolution_network.html
 
 - 현대 CNN 모델(vgg, resnet 등)은 stride 때문에 sampling 이론에 위배되어 이미지 변형에 취약하다는 점을 소개한 논문
+- 모델이 깊으면 깊을수록 이미지 변형(픽셀 shift 등)에 취약함. 그래서 픽셀을 하나만 움직여도 전혀 다른 class로 classification되기도 함
+- stride를 사용하는 한 학습 데이터를 증가시키더라도 불변성을 학습하지 못해서, 이미지 변형에 취약함
