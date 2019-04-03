@@ -15,3 +15,11 @@ paper : https://arxiv.org/abs/1603.08895?context=cs
 * text corpora를 이용해 만든 w2v과 image space를 한 공간에 두기로 함
 * 비슷하면 끌어당기고 다르면 밀어내는 성질을 이용 (ex. 구글 실험)
 * 모델 수 K 정하기 : W 늘린 후 5회 알고리즘 돌리고 결과 5%미만인 W 제거
+
+
+## A Structured Self-attentive Sentence Embedding
+
+paper: https://arxiv.org/abs/1703.03130
+
+github: https://github.com/kaushalshetty/Structured-Self-Attention
+
