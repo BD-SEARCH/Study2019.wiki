@@ -23,3 +23,7 @@ paper: https://arxiv.org/abs/1703.03130
 
 github: https://github.com/kaushalshetty/Structured-Self-Attention
 
+
+- Bi-LSTM과 Self-Attention 매커니즘을 이용해 문장을 하나의 2차원 벡터로 임베딩하는 방법 제시
+- Attention이 모든 단어에 골고루 분포되지 않고, 특정 단어에 집중될 수 있는 Penalization Term 제시
+- Author profile 등에서 CNN이나 Bi-LSTM을 사용한 기존 모델보다 더 좋은 결과를 보여주었다.
