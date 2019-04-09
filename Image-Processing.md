@@ -68,7 +68,16 @@ paper: https://arxiv.org/abs/1507.05717
 - CNN으로 이미지 피처를 추출하고, 이 피처를 양방향 LSTM에 집어넣은 뒤 label sequence로 변환해서 글자 인식하는 모델 제안
 - 이미지에서 문자열을 추출하거나 이미지로 된 악보를 인식하는데 유용하게 사용할 수 있음
 
-## Attention Branch Network:
-Learning of Attention Mechanism for Visual Explanation
+## Attention Branch Network: Learning of Attention Mechanism for Visual Explanation
 
 paper: https://www.semanticscholar.org/paper/Attention-Branch-Network%3A-Learning-of-Attention-for-Fukui-Hirakawa/5ae575c5089015643382b420fc64c52f22b4b8a2
+
+- ...
+
+## Network in Network
+
+Paper: https://arxiv.org/abs/1312.4400
+
+- CNN layer의 filter를 FC layer로 대체한 Mlconv(Multi-layer Conv) layer룰 제시한 논문
+- Mlconv의 FC layer를 Convolution의 non-linear filter로 사용한 것이 핵심. 또한, 마지막 layer를 FC layer가 아닌 Average Pooling으로 사용해 classification한 것이 특징
+- CIFAR100 등의 데이터셋에서 기존에 비해 향상된 결과를 보여주었다. 또한, 이 논문의 개념은 GoogleNet 등 이후 논문에 큰 영향을 주었다.
