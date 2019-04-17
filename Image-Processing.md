@@ -81,3 +81,7 @@ Paper: https://arxiv.org/abs/1312.4400
 - CNN layer의 filter를 FC layer로 대체한 Mlconv(Multi-layer Conv) layer룰 제시한 논문
 - Mlconv의 FC layer를 Convolution의 non-linear filter로 사용한 것이 핵심. 또한, 마지막 layer를 FC layer가 아닌 Average Pooling으로 사용해 classification한 것이 특징
 - CIFAR100 등의 데이터셋에서 기존에 비해 향상된 결과를 보여주었다. 또한, 이 논문의 개념은 GoogleNet 등 이후 논문에 큰 영향을 주었다.
+
+## Multimodal Deep Learning
+
+paper: https://people.csail.mit.edu/khosla/papers/icml2011_ngiam.pdf
