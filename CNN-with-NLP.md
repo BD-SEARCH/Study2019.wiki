@@ -34,7 +34,7 @@ paper : [link](https://www.researchgate.net/publication/329609677_Multi-channel_
 
 paper: https://arxiv.org/abs/1801.06287
 
-- / 2018
+MICCAI / 2018
 
 - layer가 2층, window가 3/4/5인 TextCNN으로 구현한 Sentence classifier 모델의 kernel이 가지는 의미를 분석한 모델
 - kernel activation에 top-3 sensitive한 n-gram 쌍이 속한 class, 또는 문법적 특성을 비교하면서 kernel의 의미를 추정하였다.
