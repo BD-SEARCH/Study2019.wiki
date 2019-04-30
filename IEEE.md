@@ -1,3 +1,16 @@
+## An End-to-End Trainable Neural Network for Image-based Sequence Recognition and Its Application to Scene Text Recognition
+
+Submit : Shi, Baoguang, Xiang Bai, and Cong Yao. IEEE, 2017
+
+Paper: https://arxiv.org/abs/1507.05717
+
+한국어 해설: https://medium.com/@mldevhong/논문-번역-rcnn-an-end-to-end-trainable-neural-network-for-image-based-sequence-recognition-and-its-f6456886d6f8
+
+- CNN과 RNN이 결합된 CRNN(Convolutional Recurrent Neural Network)을 제안한 논문
+- CNN으로 이미지 피처를 추출하고, 이 피처를 양방향 LSTM에 집어넣은 뒤 label sequence로 변환해서 글자 인식하는 모델 제안
+- 이미지에서 문자열을 추출하거나 이미지로 된 악보를 인식하는데 유용하게 사용할 수 있음
+
+
 ## Learning Deep Features for Discriminative Localization
 
 Submit : Zhou, Bolei. IEEE, 2016
