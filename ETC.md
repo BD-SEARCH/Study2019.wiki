@@ -1,3 +1,12 @@
+## Attention Branch Network: Learning of Attention Mechanism for Visual Explanation
+
+Submit : Fukui, Hiroshi. arXiv. 2018
+
+Paper: https://www.semanticscholar.org/paper/Attention-Branch-Network%3A-Learning-of-Attention-for-Fukui-Hirakawa/5ae575c5089015643382b420fc64c52f22b4b8a2
+
+- ...
+
+
 ## Class-Weighted Convolutional Features for Visual Instance Search
 
 Submit: Jimenez, Albert, Jose M. Alvarez, and Xavier Giro-i-Nieto. arXiv, 2017
