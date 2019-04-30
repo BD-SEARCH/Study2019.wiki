@@ -1,4 +1,13 @@
 Artificial Intelligence
+* [NIPS](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-NIPS)
+* [AAAI](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-AAAI)
+* [ICML](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-ICML)
+* [ICLR](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-ICLR)
+* [SIGKDD](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-SIGKDD)
+* [WSDM](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-WSDM)
+* [ICDM](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-ICDM)
+* [IJCAI](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-IJCAI)
+* [UAI](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-UAI)
 
 Computer Vision
 * [CVPR](https://github.com/BD-SEARCH/Study2019/wiki/Computer-Vision-:-CVPR)
