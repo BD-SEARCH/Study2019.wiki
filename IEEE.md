@@ -1,6 +1,6 @@
 ## An End-to-End Trainable Neural Network for Image-based Sequence Recognition and Its Application to Scene Text Recognition
 
-Submit : Shi, Baoguang, Xiang Bai, and Cong Yao. IEEE, 2017
+Submit : Shi, Baoguang, Xiang Bai, and Cong Yao. *IEEE* (2017)
 
 Paper: https://arxiv.org/abs/1507.05717
 
@@ -13,7 +13,7 @@ Paper: https://arxiv.org/abs/1507.05717
 
 ## Latent Embeddings for Zero-shot Classification
 
-Submit: Xian, Yongqin. IEEE, 2016
+Submit: Xian, Yongqin. *IEEE* (2016)
 
 Paper : https://arxiv.org/abs/1603.08895?context=cs
 
@@ -25,7 +25,7 @@ Paper : https://arxiv.org/abs/1603.08895?context=cs
 
 ## Learning Deep Features for Discriminative Localization
 
-Submit : Zhou, Bolei. IEEE, 2016
+Submit : Zhou, Bolei. *IEEE* (2016)
 
 Paper: https://arxiv.org/abs/1512.04150
 
@@ -36,7 +36,7 @@ Paper: https://arxiv.org/abs/1512.04150
 
 ## Learning Deep Structure-Preserving Image-Text Embeddings
 
-Submit : Wang, Liwei, Yin Li, and Svetlana Lazebnik. IEEE, 2016
+Submit : Wang, Liwei, Yin Li, and Svetlana Lazebnik. *IEEE* (2016)
 
 Paper: https://arxiv.org/abs/1511.06078
 
@@ -49,7 +49,7 @@ Github: https://github.com/lwwang/Two_branch_network
 
 ## Learning Two-Branch Neural Networks for Image-Text Matching Task
 
-Submit : Wang, Liwei. IEEE, 2017
+Submit : Wang, Liwei. *IEEE* (2017)
 
 Paper: https://arxiv.org/abs/1704.03470
 
