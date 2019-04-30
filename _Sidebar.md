@@ -1,3 +1,6 @@
+* ETC
+* Non-abbreviation paper
+
 Artificial Intelligence
 * [NIPS](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-NIPS)
 * [AAAI](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-AAAI)
