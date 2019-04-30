@@ -1,6 +1,19 @@
+## Class-Weighted Convolutional Features for Visual Instance Search
+
+Submit: Jimenez, Albert, Jose M. Alvarez, and Xavier Giro-i-Nieto. arXiv, 2017
+
+Paper: https://arxiv.org/abs/1707.02581
+
+Github: https://imatge-upc.github.io/retrieval-2017-cam/
+
+* CAM을 이용해 Image Retrival을 더 잘 할 수 있는 방법을 제안한 논문.
+* class별로 inverse channel sparsity에 따라 정규화된 CAM을 Sum-Pooling을 이용해서 k차원 feature 벡터로 변환한다.
+* 이 방법으로 이미지 feature를 추출하면 image retrival 성능이 향상된다
+
+
 ## Google’s Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation
 
-Submit : Johnson, Melvin. Transactions of the Association for Computational Linguistics, 2017
+Submit: Johnson, Melvin. Transactions of the Association for Computational Linguistics, 2017
 
 Paper: https://arxiv.org/abs/1611.04558
 
@@ -9,7 +22,7 @@ Paper: https://arxiv.org/abs/1611.04558
 
 ## Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation
 
-Submit : Wu, Yonghui. arXiv, 2016
+Submit: Wu, Yonghui. arXiv, 2016
 
 Paper: https://arxiv.org/abs/1609.08144
 
@@ -20,7 +33,7 @@ Paper: https://arxiv.org/abs/1609.08144
 
 ## Self-Attention Generative Adversarial Networks
 
-Submit : Zhang, Han. arXiv, 2018
+Submit: Zhang, Han. arXiv, 2018
 
 Paper: https://arxiv.org/pdf/1805.08318.pdf
 
