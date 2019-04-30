@@ -44,3 +44,15 @@ Github Repo: https://github.com/heykeetae/Self-Attention-GAN
 * feature map을 각각 1x1 Conv를 통과시켜 행렬곱한 뒤 softmax를 통과시켜 attention map을 만든다. 이 map응 1x1 conv를 통과한 feature map과 곱해서 만든 self-attention map을 GAN의 Generator에 적용하는 방법을 제시하였다.
 * 결과: GAN의 품질을 측정하는 Inception Score가 다른 모델보다 훨씬 높은 52점 기록. ImageNet을 기반으로 새로운 이미지를 생성하는 것도 잘 작동한다.
 * 요약: GAN에 Attention Mechanism을 적용하면 성능이 향상된다.
+
+
+## [Multi-channel CNN for Korean Sentiment Analysis](https://github.com/BD-SEARCH/Study2019/wiki/0.-non-abbreviation-paper#multi-channel-cnn-for-korean-sentiment-analysis)
+
+Submit: Kim, Min. HCLT, 2018
+
+paper : [link](https://www.researchgate.net/publication/329609677_Multi-channel_CNN_for_Korean_Sentiment_Analysis)
+
+- 형태소, 음절, 자소를 기준으로 문장을 분리해 각자 다른 conv layer에 통과시키는 Multichannel CNN 제안
+- OOV(Out of Vocabulary) 문제 가지는 형태소 기반 CNN 문제점을 대폭 해결
+- 구어체 문장, 오타 포함하는 문장에서 효과가 큼 -> 부정 감성 분류 성능이 높아진다 (부정 글에 구어체, 합성어 많기 때문)
+
