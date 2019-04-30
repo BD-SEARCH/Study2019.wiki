@@ -1,5 +1,7 @@
 ## Self-Attention Generative Adversarial Networks
 
+Submit : Arxiv, 2018
+
 Paper: https://arxiv.org/pdf/1805.08318.pdf
 
 Github Repo: https://github.com/heykeetae/Self-Attention-GAN
