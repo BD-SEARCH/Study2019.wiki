@@ -1,6 +1,6 @@
 ## Adversarial training methods for semi-supervised text classification
 
-Submit : Miyato, Takeru, Andrew M. Dai, and Ian Goodfellow. ICLR, 2016
+Submit : Miyato, Takeru, Andrew M. Dai, and Ian Goodfellow. *ICLR* (2016)
 
 Paper : https://arxiv.org/abs/1605.07725
 
