@@ -1,6 +1,15 @@
+## Google’s Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation
+
+Submit : Johnson, Melvin. Transactions of the Association for Computational Linguistics, 2017
+
+Paper: https://arxiv.org/abs/1611.04558
+
+- zero-shot translation 모델 하나로 여러 언어에 대한 신경망 모델을 학습하는 방법 제안
+
+
 ## Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation
 
-Submit : Yonghui Wu. Arxiv, 2016
+Submit : Wu, Yonghui. arXiv, 2016
 
 Paper: https://arxiv.org/abs/1609.08144
 
@@ -8,9 +17,10 @@ Paper: https://arxiv.org/abs/1609.08144
 - ...
 - 구글의 기존 통계 방식 번역에 비해 60% 정도 번역 오류가 줄어들었다.
 
+
 ## Self-Attention Generative Adversarial Networks
 
-Submit : Han Zhang. Arxiv, 2018
+Submit : Zhang, Han. arXiv, 2018
 
 Paper: https://arxiv.org/pdf/1805.08318.pdf
 
