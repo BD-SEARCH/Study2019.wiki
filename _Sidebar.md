@@ -1,4 +1,4 @@
-* [Non-abbreviation paper](https://github.com/BD-SEARCH/Study2019/wiki/Non-abbreviation-paper)
+* [Non-abbreviation](https://github.com/BD-SEARCH/Study2019/wiki/Non-abbreviation)
 * [ETC](https://github.com/BD-SEARCH/Study2019/wiki/ETC)
 
 Artificial Intelligence
