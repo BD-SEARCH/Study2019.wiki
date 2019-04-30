@@ -1,6 +1,6 @@
 ## [Character-Aware Neural Language Models](https://github.com/BD-SEARCH/Study2019/wiki/Non-abbreviation#character-aware-neural-language-models)
 
-Submit: Yoon Kim, AAAI, 2016
+Submit: Yoon Kim, *AAAI* (2016)
 
 Paper : https://arxiv.org/pdf/1508.06615.pdf
 
