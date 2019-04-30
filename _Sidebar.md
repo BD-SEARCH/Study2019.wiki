@@ -1,5 +1,6 @@
 * [Non-abbreviation](https://github.com/BD-SEARCH/Study2019/wiki/Non-abbreviation)
 * [ETC](https://github.com/BD-SEARCH/Study2019/wiki/ETC)
+* [IEEE](https://github.com/BD-SEARCH/Study2019/wiki/IEEE)
 
 Artificial Intelligence
 * [NIPS](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-NIPS)
