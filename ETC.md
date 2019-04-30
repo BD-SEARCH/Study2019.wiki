@@ -1,6 +1,16 @@
+## Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation
+
+Submit : Yonghui Wu. Arxiv, 2016
+
+Paper: https://arxiv.org/abs/1609.08144
+
+- encoder(8 LSTM layer) + Attention Model + decoder(8 LSTM layer)로 구성된 구글의 신경망 기계 번역 모델 소개
+- ...
+- 구글의 기존 통계 방식 번역에 비해 60% 정도 번역 오류가 줄어들었다.
+
 ## Self-Attention Generative Adversarial Networks
 
-Submit : Arxiv, 2018
+Submit : Han Zhang. Arxiv, 2018
 
 Paper: https://arxiv.org/pdf/1805.08318.pdf
 
