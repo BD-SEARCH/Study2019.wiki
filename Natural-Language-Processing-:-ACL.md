@@ -1,5 +1,5 @@
 
-## [Convolutional Neural Networks for Sentence Classification](Convolutional Neural Networks for Sentence Classification)
+## [Convolutional Neural Networks for Sentence Classification](https://github.com/BD-SEARCH/Study2019/wiki/Non-abbreviation#convolutional-neural-networks-for-sentence-classification)
 
 Submit: Yoon Kim, ACL, 2014
 
