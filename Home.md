@@ -16,6 +16,7 @@ Github: git주소
 * 논문 요약2
 * 논문 요약3
 ```
+* arXiv에만 있는 논문일 경우/분류할 폴더가 없을 경우 ETC에 넣는다.
 
 ## 요약하지 못한 것들
 [Non-abbreviation](https://github.com/BD-SEARCH/Study2019/wiki/Non-abbreviation)에 추가한다.
