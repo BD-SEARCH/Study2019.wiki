@@ -55,7 +55,7 @@ Github Repo: https://github.com/heykeetae/Self-Attention-GAN
 * 요약: GAN에 Attention Mechanism을 적용하면 성능이 향상된다.
 
 
-## [Multi-channel CNN for Korean Sentiment Analysis](https://github.com/BD-SEARCH/Study2019/wiki/0.-non-abbreviation-paper#multi-channel-cnn-for-korean-sentiment-analysis)
+## [Multi-channel CNN for Korean Sentiment Analysis](https://github.com/BD-SEARCH/Study2019/wiki/Non-abbreviation#multi-channel-cnn-for-korean-sentiment-analysis)
 
 Submit: Kim, Min. HCLT, 2018
 
