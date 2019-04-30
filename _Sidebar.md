@@ -7,11 +7,11 @@ Computer Vision
 * [ICPR](https://github.com/BD-SEARCH/Study2019/wiki/Computer-Vision-:-ICPR)
 
 Natural Language Processing
-* ACL
-* EMNLP
-* NAACL
-* EACL
-* COLING
+* [ACL](https://github.com/BD-SEARCH/Study2019/wiki/Natural-Language-Processing-:-ACL)
+* [EMNLP](https://github.com/BD-SEARCH/Study2019/wiki/Natural-Language-Processing-:-EMNLP)
+* [NAACL](https://github.com/BD-SEARCH/Study2019/wiki/Natural-Language-Processing-:-NAACL)
+* [EACL](https://github.com/BD-SEARCH/Study2019/wiki/Natural-Language-Processing-:-EACL)
+* [COLING](https://github.com/BD-SEARCH/Study2019/wiki/Natural-Language-Processing-:-COLING)
 
 Speech, Signal Processing
 * ICASSP
