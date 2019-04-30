@@ -1,9 +1,9 @@
 
 ## [Convolutional Neural Networks for Sentence Classification](https://github.com/BD-SEARCH/Study2019/wiki/Non-abbreviation#convolutional-neural-networks-for-sentence-classification)
 
-Submit: Yoon Kim, ACL, 2014
+Submit: Yoon Kim, *ACL* (2014)
 
-Paper : [link](http://www.people.fas.harvard.edu/~yoonkim/data/sent-cnn.pdf)
+Paper : http://www.people.fas.harvard.edu/~yoonkim/data/sent-cnn.pdf
 
 
 - 기존에 학습된 word vectors와 CNN을 이용하여 문장 단위 분류를 수행한다
