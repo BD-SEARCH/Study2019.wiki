@@ -1,6 +1,7 @@
 ## Adversarial training methods for semi-supervised text classification
 
 submit : ICLR, 2016
+
 paper : [link](https://arxiv.org/abs/1605.07725)
 
 - adversarial training: origin sample/noise sample을 모두 정확하게 구분하는 model
