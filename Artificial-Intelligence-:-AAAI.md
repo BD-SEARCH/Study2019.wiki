@@ -1,4 +1,4 @@
-## [Character-Aware Neural Language Models](https://github.com/BD-SEARCH/Study2019/wiki/0.-non-abbreviation-paper#character-aware-neural-language-models)
+## [Character-Aware Neural Language Models](Character-Aware Neural Language Models)
 
 Submit: Yoon Kim, AAAI, 2016
 
