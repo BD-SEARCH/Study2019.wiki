@@ -1,5 +1,5 @@
-* ETC
-* Non-abbreviation paper
+* [Non-abbreviation paper](https://github.com/BD-SEARCH/Study2019/wiki/Non-abbreviation-paper)
+* [ETC](https://github.com/BD-SEARCH/Study2019/wiki/ETC)
 
 Artificial Intelligence
 * [NIPS](https://github.com/BD-SEARCH/Study2019/wiki/Artificial-Intelligence-:-NIPS)
