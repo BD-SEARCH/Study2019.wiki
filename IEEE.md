@@ -20,3 +20,14 @@ Github: https://github.com/lwwang/Two_branch_network
 * Linear Projection과 nonlinear activation function으로 구성된 two-branch neural network를 이용하여, image와 text의 join embedding을 학습하는 방법 제안
 * 같은 category에 속한 이미지끼리/텍스트끼리 거리를 좁히는 "structure preservation"을 위한 Loss Function 사용
 * Image-to-text, text-to-image retrieval의 accuracy 향상
+
+
+## Learning Two-Branch Neural Networks for Image-Text Matching Task
+
+Submit : Wang, Liwei. IEEE, 2017
+
+Paper: https://arxiv.org/abs/1704.03470
+
+* Two-branck neural network를 기반으로 한 임베딩을 통해, Image-Text 매칭을 수행하는 방법 제안
+* 텍스트/이미지 임베딩 벡터를 element-size product하고, FC layer를 통과시키는 모델로, logistic loss 이용
+* 기존 방법에 비해 Image-Text retrival 성능이 향상되었다.
