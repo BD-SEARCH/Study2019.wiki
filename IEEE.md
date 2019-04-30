@@ -11,6 +11,18 @@ Paper: https://arxiv.org/abs/1507.05717
 - 이미지에서 문자열을 추출하거나 이미지로 된 악보를 인식하는데 유용하게 사용할 수 있음
 
 
+## Latent Embeddings for Zero-shot Classification
+
+Submit: Xian, Yongqin. IEEE, 2016
+
+Paper : https://arxiv.org/abs/1603.08895?context=cs
+
+
+* text corpora를 이용해 만든 w2v과 image space를 한 공간에 두기로 함
+* 비슷하면 끌어당기고 다르면 밀어내는 성질을 이용 (ex. 구글 실험)
+* 모델 수 K 정하기 : W 늘린 후 5회 알고리즘 돌리고 결과 5%미만인 W 제거
+
+
 ## Learning Deep Features for Discriminative Localization
 
 Submit : Zhou, Bolei. IEEE, 2016
@@ -44,14 +56,3 @@ Paper: https://arxiv.org/abs/1704.03470
 * Two-branck neural network를 기반으로 한 임베딩을 통해, Image-Text 매칭을 수행하는 방법 제안
 * 텍스트/이미지 임베딩 벡터를 element-size product하고, FC layer를 통과시키는 모델로, logistic loss 이용
 * 기존 방법에 비해 Image-Text retrival 성능이 향상되었다.
-
-## Latent Embeddings for Zero-shot Classification
-
-Submit: Xian, Yongqin. IEEE, 2016
-
-Paper : https://arxiv.org/abs/1603.08895?context=cs
-
-
-* text corpora를 이용해 만든 w2v과 image space를 한 공간에 두기로 함
-* 비슷하면 끌어당기고 다르면 밀어내는 성질을 이용 (ex. 구글 실험)
-* 모델 수 K 정하기 : W 늘린 후 5회 알고리즘 돌리고 결과 5%미만인 W 제거
