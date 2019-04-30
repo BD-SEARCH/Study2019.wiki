@@ -59,7 +59,7 @@ Github Repo: https://github.com/heykeetae/Self-Attention-GAN
 
 Submit: Kim, Min. HCLT, 2018
 
-paper : [link](https://www.researchgate.net/publication/329609677_Multi-channel_CNN_for_Korean_Sentiment_Analysis)
+paper : https://www.researchgate.net/publication/329609677_Multi-channel_CNN_for_Korean_Sentiment_Analysis
 
 - 형태소, 음절, 자소를 기준으로 문장을 분리해 각자 다른 conv layer에 통과시키는 Multichannel CNN 제안
 - OOV(Out of Vocabulary) 문제 가지는 형태소 기반 CNN 문제점을 대폭 해결
@@ -83,7 +83,7 @@ Paper: https://arxiv.org/abs/1801.06287
 
 Submit: Le, Quoc, and Tomas Mikolov. ACM, 2014
 
-paper: [link](https://arxiv.org/abs/1405.4053)
+paper: https://arxiv.org/abs/1405.4053
 
 (Doc2Vec)
 
