@@ -8,7 +8,7 @@
 ```
 ## 논문 제목
 
-Submit: 논문 저자. 학회, 년도
+Submit: 논문 저자. *학회* (년도)
 Paper: 논문 링크
 Github: git주소
 
