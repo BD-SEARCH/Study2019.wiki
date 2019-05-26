@@ -33,6 +33,17 @@ Github: https://imatge-upc.github.io/retrieval-2017-cam/
 - 이 방법으로 이미지 feature를 추출하면 image retrival 성능이 향상된다
 
 
+## Exploring Randomly Wired Neural Networks for Image Recognition
+
+Submit: Saining Xie, Alexander Kirillov, Ross Girshick, Kaiming He *arXiv* (2019)
+
+Paper: https://arxiv.org/abs/1904.01569
+
+- NAS를 생성하는 generator 제안. 네트워크를 어떻게 배치하느냐가 아닌 어떤 뉴럴 네트워크를 생성하는 가에 초점.
+- Erdős–Rényi, Barabási–Albert, Watts–Strogatz와 같은 랜덤 그래프 생성기를 mapping하여 Stochastic network generator 생성
+- 기존 regular nn보다 대체적으로 (small, regular computation regime) 높은 정확도를 보였다.
+
+
 ## Google’s Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation
 
 Submit: Johnson, Melvin. *Transactions of the Association for Computational Linguistics* (2017)
