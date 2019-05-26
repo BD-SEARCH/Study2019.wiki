@@ -1,6 +1,6 @@
 ## Consistent Comic Colorization with Pixel-wise Background Classification
 
-Submit: _NIPS, 2017_
+Submit: Kang, Sungmin. _NIPS_ (2017)
 
 Paper: https://nips2017creativity.github.io/doc/Consistent_Comic_Colorization.pdf
 
