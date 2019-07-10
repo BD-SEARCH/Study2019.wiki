@@ -24,7 +24,7 @@
 
 선배님 왈
 ```
-논문 읽을때는 abstract -> conclustion -> introduction -> method -> experiment+result -> related work 순으로 읽으렴
+논문 읽을때는 abstract -> conclusion -> introduction -> method -> experiment+result -> related work 순으로 읽으렴
 ```
 
 ------
