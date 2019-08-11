@@ -26,6 +26,10 @@ Submit: Simonyan, Karen, and Andrew Zisserman. **NIPS** (2014)
 
 Paper: http://papers.nips.cc/paper/5353-two-stream-convolutional
 
+Blog1: https://medium.com/@g789872001darren/action-recognition-paper-note-two-stream-convolutional-networks-for-action-recognition-in-videos-8974c99ac719
+
+Blog2: https://slideplayer.com/slide/14835945/
+
 * 2 stream의 convNet을 제안
 * spatial stream convNet : 인풋으로 비디오의 개별 프레임 받음
 * temporal stream convNet : multi-frame optical flow를 인풋으로 사용
