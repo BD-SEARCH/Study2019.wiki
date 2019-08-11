@@ -56,6 +56,20 @@ Paper: https://arxiv.org/abs/1704.03470
 * 텍스트/이미지 임베딩 벡터를 element-size product하고, FC layer를 통과시키는 모델로, logistic loss 이용
 * 기존 방법에 비해 Image-Text retrival 성능이 향상되었다.
 
+
+## Long-term Recurrent Convolutional Networks for Visual Recognition and Description
+
+Submit: Donahue, Jeffrey. **CVPR** (2015)
+
+Paper: http://openaccess.thecvf.com/content_cvpr_2015/html/Donahue_Long-Term_Recurrent_Convolutional_2015_CVPR_paper.html
+
+Blog: https://jay.tech.blog/2017/02/01/recurrent-convolutional-networks/
+
+* 비디오와 같은 가변 인풋과 가변 아웃풋을 허용하고 복잡하고 연속적인 것을 모델링 가능 (LRCN)
+* conv layer와 긴 범위의 연속적인 recursion을 조합
+* 직접적으로 visual convolutional model을 deep한 LSTM네트워크에 연결
+
+
 ## Photo Wake-Up: 3D Character Animation from a Single Photo
 
 Submit: Weng, Chung-Yi, Brian Curless, and Ira Kemelmacher-Shlizerman. *CVPR* (2019)
