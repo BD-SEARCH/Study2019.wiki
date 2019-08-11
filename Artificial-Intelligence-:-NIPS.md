@@ -1,6 +1,16 @@
+## Attention is All you need
+
+Submit: Vaswani, Ashish. **NIPS** (2017)
+Paper: http://papers.nips.cc/paper/7181-attention-is-all-you-need
+
+* 기존의 seq2seq 구조인 인코더-디코더를 따르면서도 attention만으로 구현한 모델, Transformer를 제안
+* 기존의 RNN, CNN 구조의 한계를 탈피하기 위함
+* encoder와 decoder, residual connection을 사용
+
+
 ## Consistent Comic Colorization with Pixel-wise Background Classification
 
-Submit: [Sungmin Kang](https://books.google.co.kr/books?id=0_JQDwAAQBAJ&pg=PA186&lpg=PA186&dq=Consistent+Comic+Colorization+with+Pixel-wise+Background+Classification&source=bl&ots=PgR1jpWyTk&sig=ACfU3U0qeJ9W0rBu8_CuVf9XQRuomIVq2w&hl=ko&sa=X&ved=2ahUKEwi2p73kiLniAhUJBKYKHblPCF8Q6AEwB3oECAoQAQ#v=onepage&q&f=false). _NIPS_ (2017)
+Submit: [Sungmin Kang](https://books.google.co.kr/books?id=0_JQDwAAQBAJ&pg=PA186&lpg=PA186&dq=Consistent+Comic+Colorization+with+Pixel-wise+Background+Classification&source=bl&ots=PgR1jpWyTk&sig=ACfU3U0qeJ9W0rBu8_CuVf9XQRuomIVq2w&hl=ko&sa=X&ved=2ahUKEwi2p73kiLniAhUJBKYKHblPCF8Q6AEwB3oECAoQAQ#v=onepage&q&f=false). **NIPS** (2017)
 
 Paper: https://nips2017creativity.github.io/doc/Consistent_Comic_Colorization.pdf
 
