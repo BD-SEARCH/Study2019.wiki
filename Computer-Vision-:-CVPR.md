@@ -4,7 +4,7 @@ Submit: Shi, Baoguang, Xiang Bai, and Cong Yao. *CVPR* (2017)
 
 Paper: https://arxiv.org/abs/1507.05717
 
-한국어 해설: https://medium.com/@mldevhong/논문-번역-rcnn-an-end-to-end-trainable-neural-network-for-image-based-sequence-recognition-and-its-f6456886d6f8
+Blog: https://medium.com/@mldevhong/논문-번역-rcnn-an-end-to-end-trainable-neural-network-for-image-based-sequence-recognition-and-its-f6456886d6f8
 
 - CNN과 RNN이 결합된 CRNN(Convolutional Recurrent Neural Network)을 제안한 논문
 - CNN으로 이미지 피처를 추출하고, 이 피처를 양방향 LSTM에 집어넣은 뒤 label sequence로 변환해서 글자 인식하는 모델 제안
@@ -69,7 +69,7 @@ Blog: https://deepmi.me/paper/architecture/19303/
 
 * RGB mono camera와 리얼타임 스피드를 보이는 CPU모델 VTN(Video Transformer Network) 제시
 * 어떻게하면 여러 모델을 하나의 모델로 만들어 정확도를 향상시킬 수 있는지를 설명
-* - 행동 인식같은 비디오 레벨 테스크는 동작의 모호성을 해결하기 위해 여러 프레임의 정보를 종합하여 일시적인 구조를 고려해야 함
+* 행동 인식같은 비디오 레벨 테스크는 동작의 모호성을 해결하기 위해 여러 프레임의 정보를 종합하여 일시적인 구조를 고려해야 함
 
 
 ## Long-term Recurrent Convolutional Networks for Visual Recognition and Description
