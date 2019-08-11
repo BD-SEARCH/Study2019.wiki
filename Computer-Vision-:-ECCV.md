@@ -1,8 +1,8 @@
 ## Temporal Relational Reasoning in Videos
 
-Submit : Zhou, Bolei. _ECCV_(2018)
+Submit: Zhou, Bolei. _ECCV_(2018)
 
-Paper : http://openaccess.thecvf.com/content_ECCV_2018/html/Bolei_Zhou_Temporal_Relational_Reasoning_ECCV_2018_paper.html
+Paper: http://openaccess.thecvf.com/content_ECCV_2018/html/Bolei_Zhou_Temporal_Relational_Reasoning_ECCV_2018_paper.html
 
 * temporal relational reasoining을 가능하게 하는 TRN(Temporal Relation Network) 제시
 * multiple time scale의 비디오 프레임을 가지고 추론 및 학습
