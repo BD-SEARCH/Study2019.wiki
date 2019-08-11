@@ -1,6 +1,6 @@
 ## An End-to-End Trainable Neural Network for Image-based Sequence Recognition and Its Application to Scene Text Recognition
 
-Submit : Shi, Baoguang, Xiang Bai, and Cong Yao. *CVPR* (2017)
+Submit: Shi, Baoguang, Xiang Bai, and Cong Yao. *CVPR* (2017)
 
 Paper: https://arxiv.org/abs/1507.05717
 
@@ -15,7 +15,7 @@ Paper: https://arxiv.org/abs/1507.05717
 
 Submit: Xian, Yongqin. *CVPR* (2016)
 
-Paper : https://arxiv.org/abs/1603.08895?context=cs
+Paper: https://arxiv.org/abs/1603.08895?context=cs
 
 * text corpora를 이용해 만든 w2v과 image space를 한 공간에 두기로 함
 * 비슷하면 끌어당기고 다르면 밀어내는 성질을 이용 (ex. 구글 실험)
@@ -24,7 +24,7 @@ Paper : https://arxiv.org/abs/1603.08895?context=cs
 
 ## Learning Deep Features for Discriminative Localization
 
-Submit : Zhou, Bolei. *CVPR* (2016)
+Submit: Zhou, Bolei. *CVPR* (2016)
 
 Paper: https://arxiv.org/abs/1512.04150
 
@@ -35,7 +35,7 @@ Paper: https://arxiv.org/abs/1512.04150
 
 ## Learning Deep Structure-Preserving Image-Text Embeddings
 
-Submit : Wang, Liwei, Yin Li, and Svetlana Lazebnik. *CVPR* (2016)
+Submit: Wang, Liwei, Yin Li, and Svetlana Lazebnik. *CVPR* (2016)
 
 Paper: https://arxiv.org/abs/1511.06078
 
@@ -48,10 +48,20 @@ Github: https://github.com/lwwang/Two_branch_network
 
 ## Learning Two-Branch Neural Networks for Image-Text Matching Task
 
-Submit : Wang, Liwei. *CVPR* (2017)
+Submit: Wang, Liwei. *CVPR* (2017)
 
 Paper: https://arxiv.org/abs/1704.03470
 
 * Two-branck neural network를 기반으로 한 임베딩을 통해, Image-Text 매칭을 수행하는 방법 제안
 * 텍스트/이미지 임베딩 벡터를 element-size product하고, FC layer를 통과시키는 모델로, logistic loss 이용
 * 기존 방법에 비해 Image-Text retrival 성능이 향상되었다.
+
+## Photo Wake-Up: 3D Character Animation from a Single Photo
+
+Submit: Weng, Chung-Yi, Brian Curless, and Ira Kemelmacher-Shlizerman. *CVPR* (2019)
+
+Paper: http://openaccess.thecvf.com/content_CVPR_2019/html/Weng_Photo_Wake-Up_3D_Character_Animation_From_a_Single_Photo_CVPR_2019_paper.html
+
+* single photo를 3D로 인간을 보여주는 애플리케이션
+* 모델의 몸을 애니메이션화 하기 위해 분해할 수 있는 2D warping method 제안
+* Mesh construction, Self occulsion, Final Steps으로 구성
