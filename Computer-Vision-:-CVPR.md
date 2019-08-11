@@ -57,6 +57,19 @@ Paper: https://arxiv.org/abs/1704.03470
 * 기존 방법에 비해 Image-Text retrival 성능이 향상되었다.
 
 
+## Lightweight Network Architecture for Real-Time Action Recognition
+
+Submit: Kozlov, Alexander, Vadim Andronov, Yana Gritsenko. **CVPR** (2019)
+
+Paper: https://arxiv.org/abs/1905.08711
+
+Git: https://github.com/opencv/openvino_training_extensions/tree/develop/pytorch_toolkit/action_recognition
+
+Blog: https://deepmi.me/paper/architecture/19303/
+
+* 투비컨티뉴
+
+
 ## Long-term Recurrent Convolutional Networks for Visual Recognition and Description
 
 Submit: Donahue, Jeffrey. **CVPR** (2015)
