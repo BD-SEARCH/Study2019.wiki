@@ -94,3 +94,13 @@ Paper: http://openaccess.thecvf.com/content_CVPR_2019/html/Weng_Photo_Wake-Up_3D
 * single photo를 3D로 인간을 보여주는 애플리케이션
 * 모델의 몸을 애니메이션화 하기 위해 분해할 수 있는 2D warping method 제안
 * Mesh construction, Self occulsion, Final Steps으로 구성
+
+## Temporal Action Localization in Untrimmed Videos via Multi-stage CNNs
+
+Submit: Zheng Shou, Dongang Wang, and Shih-Fu Chang, *CVPR* (2016)
+
+Paper: https://arxiv.org/abs/1601.02129
+
+* Proposal network: action을 포함한 긴 비디오에서 후보 segments를 식별
+* Classification network: 1vsN action classification을 학습해 localization network 초기화
+* Localization network: 학습된 classification network를 파인튜닝하여 각 action을 localize
