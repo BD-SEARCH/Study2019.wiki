@@ -104,3 +104,13 @@ Paper: https://arxiv.org/abs/1601.02129
 * Proposal network: action을 포함한 긴 비디오에서 후보 segments를 식별
 * Classification network: 1vsN action classification을 학습해 localization network 초기화
 * Localization network: 학습된 classification network를 파인튜닝하여 각 action을 localize
+
+## Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset
+
+submit: Joao Carreira, Andrew Zisserman, *CVPR* (2017)
+
+paper: http://openaccess.thecvf.com/content_cvpr_2017/html/Carreira_Quo_Vadis_Action_CVPR_2017_paper.html
+
+- Kinetics: 400개 class에 대해서 최소 400개, 10초 이상의 비디오 클립이 있는 30만개 dataset 제안
+- pre-trained 2D Conv filter를 weight를 그대로 복사하여 time축으로 확장한 I3D 모델
+- Kinetics와 같이 큰 데이터셋을 이용한 transfer learning의 효과가 있었음.
