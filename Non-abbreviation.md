@@ -357,8 +357,6 @@ action recognition에서 유명했던 모델들
     - 아주 많이는 아니지만 조금씩, 대략 2~3정도 상승
     - 3d conv같은 경우 이미지에 대한 pretraining 가져올 순 없었지만 다른건 가능
 
----
-
 * kinetics로 프리트레이닝했을 때 과연 효과가 있었을까?
   * transfer learning (크게 두가지 방법)
     - Fixed
