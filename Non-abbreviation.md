@@ -258,8 +258,6 @@ further observations
 
 action recognition에서 유명했던 모델들
 
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled.png)
-
 (e) 여기서 제안한 I3D 
 
 그전까지의 architecture들은 선두주자는 없었다. 
@@ -270,18 +268,12 @@ action recognition에서 유명했던 모델들
 
 ### related works
 
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%201.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%201.png)
-
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%202.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%202.png)
-
 - 2D conv + LSTM
     - 2d conv으로 frame by frame. 장당 conv에 넣음
     - 그 결과를 aggregation해서 (풀링) average/sum/max pooling해서 하나로 aggregation해서 판정
     - pooling대신 아웃풋을 LSTM연결 temporal modeling
     - 시간축 다르게 모델링 → 성능이 그렇게 좋지는 않았다
     - RNN은 시퀀셜하게 해야하기때문에 연산이 어려웠다
-
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%203.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%203.png)
 
 - C3D
     - 비디오를 이해하기위한 3d사용
@@ -292,10 +284,6 @@ action recognition에서 유명했던 모델들
     - Sports1M 데이터셋 사용. 트레이닝: 한달 걸림
     - 2d conv는 resnet, inception과 같은 효율적인거 사용 그러나 3d는 그게 없음
     - 가장 기본적으로 하면 연산량 굉장히 많음, 좋은 결과 나오진 않음
-
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%204.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%204.png)
-
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%205.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%205.png)
 
 - optical flow 적용한 two-stream network (c)
     - 3d보다 (c3d) 훨씬 좋은 결과
@@ -314,8 +302,6 @@ action recognition에서 유명했던 모델들
     - single frame image에 대해 conv 결과와 / optical flow를 거쳐서 하나의 액션을 정함
     - 연산량 적고 정확도 굉장히 높음
 
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%206.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%206.png)
-
 - two-stream network (d)
     - c와 다른건 3d를 한번 더 붙임 (뒤에)
     - feature extract를 위한게 아니고 양쪽 conv에서 나온 loss function의 joint loss를 minimize를 하기 위한 방법을 잘 모르겠으니 **3d conv 필터가 학습해서 joint한걸 minimize하겠지 하는 마음**
@@ -323,10 +309,6 @@ action recognition에서 유명했던 모델들
     - 결과는 c와 수치적으로 큰 차이는 나지 않음
 
 ### method
-
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%207.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%207.png)
-
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%208.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%208.png)
 
 - I3D (오늘의 것)
     - 3d conv활용. (앞에서 나온 3d는 네트워크를 새롭게 정의)
@@ -341,8 +323,6 @@ action recognition에서 유명했던 모델들
     - 가로세로축은 픽셀단위인데 시간축은 프레임단위. 이건 말이 안됨
     - 그래서 inceptionV1으로 아키텍쳐 만들었을 때 7x7 → 7x7x7 , 1x1 → 1x1x1이 기본 정의
     - 그래서! 앞에있는 맥스풀링 두개는 시간축으로 맥스풀링 하지 않는다
-
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%209.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%209.png)
 
 요약
 
@@ -367,19 +347,11 @@ action recognition에서 유명했던 모델들
 
 ### experiment
 
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%2010.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%2010.png)
-
 - kinetics
-
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%2011.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%2011.png)
-
 - 3가지 데이터 사용
 - 5가지의 액션 architecture 사용
 - I3D가 가장 높은 결과를 보여줌 (셋 다)
 - optical flow를 쓰는 3가지 (c,d,e)가 성능 좋았다는걸 알 수 있다
-
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%2012.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%2012.png)
-
 - kinetics에서 실험
     - ImageNet으로 pretraining 한 것이 과연 도움이 되었는가? 실험
     - 아주 많이는 아니지만 조금씩, 대략 2~3정도 상승
@@ -387,22 +359,16 @@ action recognition에서 유명했던 모델들
 
 ---
 
-kinetics로 프리트레이닝했을 때 과연 효과가 있었을까?
-
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%2013.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%2013.png)
-
-transfer learning (크게 두가지 방법)
-
-- Fixed
-    - 큰 dataset으로 pretraining 한 후에 weight를 fix하고 마지막에 classfier layer만 새로 트레이닝
-- Full-FT
-    - 모든 layer에 대해 새로운 타겟 dataset으로 다 업데이트 해주는 fine tuning
-- UCF101, HMDB-51사용
-- pretraining 안했을 때보다 했을 때 성능 좋음
-- Fixed < Full-FT
-- 데이터가 두개씩 있는데 ~~/~~는 imageNet pretraining 값 가지고 갈까말까 : 큰차이는 안나더라
-
-![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%2014.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%2014.png)
+* kinetics로 프리트레이닝했을 때 과연 효과가 있었을까?
+  * transfer learning (크게 두가지 방법)
+    - Fixed
+      - 큰 dataset으로 pretraining 한 후에 weight를 fix하고 마지막에 classfier layer만 새로 트레이닝
+    - Full-FT
+      - 모든 layer에 대해 새로운 타겟 dataset으로 다 업데이트 해주는 fine tuning
+  - UCF101, HMDB-51사용
+  - pretraining 안했을 때보다 했을 때 성능 좋음
+  - Fixed < Full-FT
+  - 데이터가 두개씩 있는데 ~~/~~는 imageNet pretraining 값 가지고 갈까말까 : 큰차이는 안나더라
 
 SOTA 알고리즘 비교했을 때, I3D가 가장 높은 성능을 보임
 
@@ -412,12 +378,8 @@ SOTA 알고리즘 비교했을 때, I3D가 가장 높은 성능을 보임
 
 ### conclusion
 
-kinetics처럼 큰 dataset을 사용했더니 pretraining하는 효과가 있었다
-
-최적이라고 생각하는 architecture 제안
-
-2017년에 나옴
-
-올해는 facebook에서는 slow fast (optical flow사용하지 않는 network)가 좋음
-
-다른 task에 적용했을 때도 이런 방법이 효과가 있을지는 모르겠으니 한번 해봐라~
+* kinetics처럼 큰 dataset을 사용했더니 pretraining하는 효과가 있었다
+* 최적이라고 생각하는 architecture 제안
+* 2017년에 나옴
+* 올해는 facebook에서는 slow fast (optical flow사용하지 않는 network)가 좋음
+* 다른 task에 적용했을 때도 이런 방법이 효과가 있을지는 모르겠으니 한번 해봐라~
