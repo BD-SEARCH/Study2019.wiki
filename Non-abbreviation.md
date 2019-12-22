@@ -239,8 +239,11 @@ further observations
 ### discussion
 
 # Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset
+
 ### abstract
+
 ### introduction
+
 - imagenet으로 이미지 분류를 하면서 알게된게 굉장히 큰 데이터셋으로 프리트레이닝하면 다른 도메인의 문제로도 확대 적용하는데 굉장히 많은 도움 된다
 - 네트워크 구조 바뀌어도 도움된다
 - 큰 비디오 데이터셋이 있다면 → 프리트레이닝으로 퍼포먼스 높일 수 있지 않을까
@@ -248,26 +251,38 @@ further observations
     - SOTA 아키텍쳐 다시 구현
     - HMDB-51, UCF-101인 작은 데이터셋으로 프리트레이닝하고 하니 소타
 - I3D 모델 제안
+
 ---
+
 ![https://user-images.githubusercontent.com/13168096/62291206-4b241880-b49e-11e9-883a-04ead978d77b.png](https://user-images.githubusercontent.com/13168096/62291206-4b241880-b49e-11e9-883a-04ead978d77b.png)
+
 action recognition에서 유명했던 모델들
+
 ![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled.png)
+
 (e) 여기서 제안한 I3D 
+
 그전까지의 architecture들은 선두주자는 없었다. 
+
 - 2d할지 3d할지의 차이뿐. RGB만 넣어서 처리할지
 - optical flow를 새로운 feature로 집어넣어서 활용할 것인지
 - 2d로 frame by frame할지 어떻게 aggregation할지
-# related works
+
+### related works
+
 ![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%201.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%201.png)
 
 ![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%202.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%202.png)
+
 - 2D conv + LSTM
     - 2d conv으로 frame by frame. 장당 conv에 넣음
     - 그 결과를 aggregation해서 (풀링) average/sum/max pooling해서 하나로 aggregation해서 판정
     - pooling대신 아웃풋을 LSTM연결 temporal modeling
     - 시간축 다르게 모델링 → 성능이 그렇게 좋지는 않았다
     - RNN은 시퀀셜하게 해야하기때문에 연산이 어려웠다
+
 ![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%203.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%203.png)
+
 - C3D
     - 비디오를 이해하기위한 3d사용
     - 3d: time축으로도 dimension연장
@@ -277,6 +292,7 @@ action recognition에서 유명했던 모델들
     - Sports1M 데이터셋 사용. 트레이닝: 한달 걸림
     - 2d conv는 resnet, inception과 같은 효율적인거 사용 그러나 3d는 그게 없음
     - 가장 기본적으로 하면 연산량 굉장히 많음, 좋은 결과 나오진 않음
+
 ![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%204.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%204.png)
 
 ![Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%205.png](Quo%20Vadis%20Action%20Recognition%20A%20New%20Model%20and%20the%20K/Untitled%205.png)
