@@ -1,3 +1,13 @@
+## [Everybody Dance Now](https://github.com/BD-SEARCH/Study2019/wiki/Non-abbreviation#everybody-dance-now)
+
+Submit: Caroline Chan, Shiry Ginosar, Tinghui Zhou, Alexei A. Efros. **ICCV** (2019)
+
+Paper: https://arxiv.org/abs/1808.07371
+
+* "do as I do" motion transfer하는 간단한 method 제안
+* 각 frame별 img2img translation
+* source에서 pose ditection을 해 target에 mapping, 얼굴은 GAN 사용하여 더 자연스럽게
+
 ## Learning Spatiotemporal Features with 3D Convolutional Networks
 
 Submit: Tran, Du. **ICCV** (2015)
