@@ -1,4 +1,4 @@
-## [Everybody Dance Now]
+## [[Everybody Dance Now]]
 
 Submit: Caroline Chan, Shiry Ginosar, Tinghui Zhou, Alexei A. Efros. **ICCV** (2019)
 
