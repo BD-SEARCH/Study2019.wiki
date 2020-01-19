@@ -1,4 +1,4 @@
-## [Everybody Dance Now](https://github.com/BD-SEARCH/Study2019/wiki/Non-abbreviation#everybody-dance-now)
+## [Everybody Dance Now]
 
 Submit: Caroline Chan, Shiry Ginosar, Tinghui Zhou, Alexei A. Efros. **ICCV** (2019)
 
