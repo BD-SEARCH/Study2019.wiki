@@ -1,4 +1,13 @@
 
+## A Closer Look at Few-shot Classification
+
+Submit: Wei-Yu Chen, Yen-Cheng Liu, Zsolt Kira, Yu-Chiang Frank Wang, Jia-Bin Huang. __ICLR__ (2019)
+
+paper: https://arxiv.org/abs/1904.04232
+
+- few-shot classification 모델의 테스트 방법 및 비교, baseline 제시
+- 
+
 ## Adaptive Neural Trees
 
 Submit: Ryutaro Tanno, Kai Arulkumaran, Daniel C. Alexander, Antonio Criminisi, Aditya Nori. _ICLR_ (2019)
