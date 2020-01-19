@@ -105,7 +105,7 @@ Paper: https://arxiv.org/abs/1601.02129
 * Classification network: 1vsN action classification을 학습해 localization network 초기화
 * Localization network: 학습된 classification network를 파인튜닝하여 각 action을 localize
 
-## Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset
+## [[Quo Vadis, Action Recognition? A New Model and the Kinetics Dataset]]
 
 submit: Joao Carreira, Andrew Zisserman, *CVPR* (2017)
 
