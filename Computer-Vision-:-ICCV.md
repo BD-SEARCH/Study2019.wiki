@@ -8,7 +8,7 @@ Paper: https://arxiv.org/abs/1808.07371
 * 각 frame별 img2img translation
 * source에서 pose ditection을 해 target에 mapping, 얼굴은 GAN 사용하여 더 자연스럽게
 
-## Learning Spatiotemporal Features with 3D Convolutional Networks
+## [[Learning Spatiotemporal Features with 3D Convolutional Networks]]
 
 Submit: Tran, Du. **ICCV** (2015)
 
