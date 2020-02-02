@@ -2,7 +2,7 @@ Submit: Tran, Du. **ICCV** (2015)
 
 Paper: https://arxiv.org/pdf/1412.0767.pdf
 
-## **abstract**
+## abstract
 
 - deep한 3차원의 conv network를 사용해 시공간적인 특징을 학습
 - 3가지 특징
@@ -11,7 +11,7 @@ Paper: https://arxiv.org/pdf/1412.0767.pdf
     - C3D가 4개의 다른 벤치마크 중에서 가장 뛰어난 성능을 보였다
 - 특징이 명확: 단지 10차원에서 UCF101에서 52.8%의 정확도를 보였다. 빠른 conv 추론덕에 계산하기 효율이 좋다. 개념적으로 아주 심플하고 학습시키지 쉽다
 
-## **introduction**
+## introduction
 
 video를 이해하는 것에서는, 검색/추천/랭킹 등 여러 목적을 가지고 다양한 접근방법을 가지고 해결해왔다. 그러나 대규모 비디오 task를 같게 해결하려는 generic video descriptor의 필요성이 존재한다
 
@@ -32,16 +32,14 @@ video를 이해하는 것에서는, 검색/추천/랭킹 등 여러 목적을 �
     - 4개의 다른 테스크와 6개의 다른 벤치마크에서 가장 우수했거나 근접.
     - 작고 효율적
 
-## **related works**
+## related works
 
-## **method**
+## method
 
 3d convNet작동 설명, large-scale dataset에서 feature 학습을 위해 어떻게 학습시켜야 하는지 설명할 예정
 
 - 3d conv
-    - 
-
-        ![https://jaydottechdotblog.files.wordpress.com/2017/01/c3d-2d-3d-convolutions-diagram.png?w=730](https://jaydottechdotblog.files.wordpress.com/2017/01/c3d-2d-3d-convolutions-diagram.png?w=730)
+    - ![image](https://user-images.githubusercontent.com/13168096/73604796-ddd27b00-45d9-11ea-9f74-1e05a51ec146.png)
 
     - 3d ConvNet은 3d convolution과 3d pooling 덕에 temporal information을 더 잘 모델링 할 수 있다
         - 3d conv에서 conv, pooling은 시공간적으로 작동 가능. 2d conv는 오직 공간적으로만
@@ -57,11 +55,9 @@ video를 이해하는 것에서는, 검색/추천/랭킹 등 여러 목적을 �
         - 중간규모의 UCF101로 먼저 실험.
         - [37]에 따르면 2d보다 3*3의 conv kernel이 가장 좋은 결과를 보임. 그래서 여기에서 깊이만 3d conv kernel로 수정함
 
-## **2d conv vs 3d conv 수식 비교 ([15] 3D Convolutional Neural Networks for Human Action Recognition 논문)**
+## 2d conv vs 3d conv 수식 비교 ([15] 3D Convolutional Neural Networks for Human Action Recognition 논문)
 
-- 
-
-    ![https://jaydottechdotblog.files.wordpress.com/2017/02/c3d-2d-convolution-eq.png?w=411&h=84](https://jaydottechdotblog.files.wordpress.com/2017/02/c3d-2d-convolution-eq.png?w=411&h=84)
+- ![image](https://user-images.githubusercontent.com/13168096/73604803-f347a500-45d9-11ea-8c7f-dca3acb28cef.png)
 
     - 2d convolution
         - x,y,z : feature map/volume의 좌표
@@ -74,18 +70,17 @@ video를 이해하는 것에서는, 검색/추천/랭킹 등 여러 목적을 �
         - tanh(.) : activation function이 hyperbolic tangent라는 것을 가정 (변경 가능)
         - w^(pq)ijk : k번째 feature map의 커널 (p,q)에서의 값
         - P, Q: 높이, 폭
-- 
-
-    ![https://jaydottechdotblog.files.wordpress.com/2017/02/c3d-3d-convolution-eq.png?w=442&h=78](https://jaydottechdotblog.files.wordpress.com/2017/02/c3d-3d-convolution-eq.png?w=442&h=78)
+- ![image](https://user-images.githubusercontent.com/13168096/73604809-00649400-45da-11ea-8a88-ae8d04bc47fa.png)
 
     - 3d convolution
         - x,y,z : feature map/volume의 좌표
 
-    ![https://user-images.githubusercontent.com/13168096/66751293-a5dbe680-eec9-11e9-8a35-c8a9aa0ab56c.png](https://user-images.githubusercontent.com/13168096/66751293-a5dbe680-eec9-11e9-8a35-c8a9aa0ab56c.png)
+    ![image](https://user-images.githubusercontent.com/13168096/73604810-09556580-45da-11ea-8900-0e0edbb2cfbe.png)
+
 
     기존의 2d conv
 
-    ![https://user-images.githubusercontent.com/13168096/66751302-b2603f00-eec9-11e9-8f28-80bc44ff2096.png](https://user-images.githubusercontent.com/13168096/66751302-b2603f00-eec9-11e9-8f28-80bc44ff2096.png)
+    ![image](https://user-images.githubusercontent.com/13168096/73604811-0f4b4680-45da-11ea-8632-f4c845b8008d.png)
 
     3d conv
 
@@ -95,7 +90,7 @@ video를 이해하는 것에서는, 검색/추천/랭킹 등 여러 목적을 �
 
     [https://page-box.tistory.com/9](https://page-box.tistory.com/9) 
 
-    ![https://user-images.githubusercontent.com/13168096/66751319-bbe9a700-eec9-11e9-8477-d515bc3ad5fd.png](https://user-images.githubusercontent.com/13168096/66751319-bbe9a700-eec9-11e9-8477-d515bc3ad5fd.png)
+    ![image](https://user-images.githubusercontent.com/13168096/73604816-1a05db80-45da-11ea-80c8-123a5f8e298c.png)
 
     ---
 
@@ -134,9 +129,8 @@ video를 이해하는 것에서는, 검색/추천/랭킹 등 여러 목적을 �
         - 감소: 7-5-5-3-3
         - 이 모두 마지막 pooling layer에서 아웃풋 크기 똑같아서 fc에 대한 파라미터 수 같음
         - conv layer에서만 kernel temporal depth가 달라서 파라미터가 다를 뿐
-    - 
+    - ![image](https://user-images.githubusercontent.com/13168096/73604818-22f6ad00-45da-11ea-8e1f-1dcc9104263e.png)
 
-        ![https://user-images.githubusercontent.com/13168096/66753680-47b20200-eecf-11e9-9ddd-fed85946d267.png](https://user-images.githubusercontent.com/13168096/66753680-47b20200-eecf-11e9-9ddd-fed85946d267.png)
 
         - 2d conv가 가장 worst였고 UCF101에서 3x3x3가 가장 좋은 성능을 내었다
         - UCF101은 중간규모였으니 이제 대규모에서 테스트
@@ -149,7 +143,8 @@ pooling layer: 5개
 
 2개의 fc layer, softmax layer
 
-![https://user-images.githubusercontent.com/13168096/66752376-374c5800-eecc-11e9-9eef-adc6e8138aa9.png](https://user-images.githubusercontent.com/13168096/66752376-374c5800-eecc-11e9-9eef-adc6e8138aa9.png)
+![image](https://user-images.githubusercontent.com/13168096/73604824-2c801500-45da-11ea-8797-d6d4cb2b8aa0.png)
+
 
 모든 3d conv filter: 3x3x3, stride: 1x1x1
 
@@ -157,11 +152,9 @@ pooling layer: 5개
 
 fully connected layer는 4096개의 아웃풋
 
-### **experiment**
+### experiment
 
 Sports-1M: UCF101에 비해 클래서 5배, 데이터 100배
-
-![file:///Users/soyoung/Documents/File%20Cabinet/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202019-10-14%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%2010.21.17.png?lastModify=1574230511](file:///Users/soyoung/Documents/File%20Cabinet/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202019-10-14%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%2010.21.17.png?lastModify=1574230511)
 
 모델은 Deepvideo(이전에 3d적용했던 모델)과 비교
 
@@ -171,9 +164,7 @@ Sports-1M: UCF101에 비해 클래서 5배, 데이터 100배
 
 - C3D 둘 다 DeepVideo보다 성능 좋음. conv pooling보다는 낮음. 근데 저건 긴 클립 쓰니까 직접 비교 불가. conv pooling은 120프레임으로 사용하기 때문에 clip hit, video hit 차이 작음
 
-![file:///Users/soyoung/Documents/File%20Cabinet/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202019-10-14%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%2010.28.49.png?lastModify=1574230511](file:///Users/soyoung/Documents/File%20Cabinet/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202019-10-14%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%2010.28.49.png?lastModify=1574230511)
-
-## **C3D는 무엇을 배우는가?**
+## C3D는 무엇을 배우는가?
 
 - C3D는 첫 몇 프레임에서 외관에 초점을 맞추다가 두드러지는 움직임을 추적함
 - 그림은 두가지 conv5의 feature map을 시각화한다
@@ -181,29 +172,26 @@ Sports-1M: UCF101에 비해 클래서 5배, 데이터 100배
     - 2) 먼저 눈에 초점 맞춘 후 화장시 주위에 일어나는 동작을 초점
     - 따라서 C3D는 움직임과 외관 모두를 선택적으로 초점본다는 점에서 2d convNet과 다름
 
-## **실험**
+## 실험
 
 C3D갖고 video clip에서 시도할 수 있는 3가지 성능평가에서 비교
 
 - action recognition
-    - 
+    - ![image](https://user-images.githubusercontent.com/13168096/73604830-44f02f80-45da-11ea-8883-754a98ffcfa8.png)
 
-        ![https://user-images.githubusercontent.com/13168096/66755542-2226f780-eed3-11e9-81f2-e3a00f6349ce.png](https://user-images.githubusercontent.com/13168096/66755542-2226f780-eed3-11e9-81f2-e3a00f6349ce.png)
 
     - C3D와 SVM을 함꼐 사용. action recognition에서 좋은 결과
 - action similarity labeling
     - ASLAN dataset
         - 전에 한번도 본 적 없는 video에 대해 측정
-        - 
+        - ![image](https://user-images.githubusercontent.com/13168096/73604833-4de10100-45da-11ea-9057-9b5c382d69b4.png)
 
-            ![https://user-images.githubusercontent.com/13168096/66755631-57cbe080-eed3-11e9-9504-b6007d38b880.png](https://user-images.githubusercontent.com/13168096/66755631-57cbe080-eed3-11e9-9504-b6007d38b880.png)
 
         - 
 - scene and object recognition
     - Maryland, YUPENN벤치마크
-    - 
+    - ![image](https://user-images.githubusercontent.com/13168096/73604835-5802ff80-45da-11ea-8afb-e6eff5296b6d.png)
 
-        ![https://user-images.githubusercontent.com/13168096/66755744-95c90480-eed3-11e9-8fa1-5b4f222d44da.png](https://user-images.githubusercontent.com/13168096/66755744-95c90480-eed3-11e9-8fa1-5b4f222d44da.png)
 
     - [4]
     - [41]
@@ -211,7 +199,7 @@ C3D갖고 video clip에서 시도할 수 있는 3가지 성능평가에서 비�
     - [9]
     - imagenet과 비교했을때 약간의 성능 상승
 
-## **conclusion**
+## conclusion
 
 - 비디오 분석에서 3d conv가 시공간적 피쳐를 학습하는 것이 가능하다는 것을 보임
 - 3d conv에 가장 가장 최적인 termporal kernel length를 찾으려 함
