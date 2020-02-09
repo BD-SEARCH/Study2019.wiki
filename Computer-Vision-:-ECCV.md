@@ -1,3 +1,13 @@
+## Recycle-gan: Unsupervised video retargeting
+
+Paper: http://openaccess.thecvf.com/content_ECCV_2018/html/Aayush_Bansal_Recycle-GAN_Unsupervised_Video_ECCV_2018_paper.html
+
+Submit: Bansal, Aayush. _ECCV_(2018)
+
+* 
+* 
+* 
+
 ## Temporal Relational Reasoning in Videos
 
 Submit: Zhou, Bolei. _ECCV_(2018)
