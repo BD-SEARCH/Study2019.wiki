@@ -6,7 +6,7 @@ Paper: http://openaccess.thecvf.com/content_ECCV_2018/html/Aayush_Bansal_Recycle
 
 * temporal domain(video->video)같은 곳에서는 cycle GAN으로는 부족하다.
 * 단순히 2D 이미지 하나만을 input으로 두는 cycle GAN과는 달리, time t까지의 image sequence를 보고 다음 image를 predict하는 Temporal predictor를 추가하였다.
-* CycleGAN보다 성능이 더 향상되었다.
+* 긴 시간의 비디오도 잘 처리할 수 있게 되었다.
 
 ## Temporal Relational Reasoning in Videos
 
