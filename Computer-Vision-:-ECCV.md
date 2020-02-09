@@ -4,7 +4,7 @@ Paper: http://openaccess.thecvf.com/content_ECCV_2018/html/Aayush_Bansal_Recycle
 
 Submit: Bansal, Aayush. _ECCV_(2018)
 
-* 
+* temporal domain(video->video)같은 곳에서는 cycle GAN으로는 부족하다.
 * 
 * 
 
