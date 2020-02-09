@@ -1,8 +1,8 @@
 ## Recycle-gan: Unsupervised video retargeting
 
-Paper: http://openaccess.thecvf.com/content_ECCV_2018/html/Aayush_Bansal_Recycle-GAN_Unsupervised_Video_ECCV_2018_paper.html
-
 Submit: Bansal, Aayush. _ECCV_(2018)
+
+Paper: http://openaccess.thecvf.com/content_ECCV_2018/html/Aayush_Bansal_Recycle-GAN_Unsupervised_Video_ECCV_2018_paper.html
 
 * temporal domain(video->video)같은 곳에서는 cycle GAN으로는 부족하다.
 * 
