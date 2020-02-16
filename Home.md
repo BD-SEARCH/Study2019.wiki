@@ -4,6 +4,8 @@
 * 남에게 보이기 위함이 아닌, 본인이 다시 읽었을 때 상기하기 위함
   * 또한 논문 읽는 데에 부담을 갖지 않기 위함
 
+* 저명한 conference를 읽도록 한다 : [분야 별 conference 랭킹](http://www.conferenceranks.com/visualization/msar2014.html?field=Graphics&visualization=Bars)
+
 ## 양식
 ```
 ## 논문 제목
