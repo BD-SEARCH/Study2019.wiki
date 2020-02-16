@@ -1,3 +1,13 @@
+## Adversarial Examples Are Not Bugs, They Are Features
+
+Submit: Ilyas, Andrew. **NIPS** (2019)
+
+Paper: http://papers.nips.cc/paper/8307-adversarial-examples-are-not-bugs-they-are-features
+
+* 이미지 안에는 robust뿐만 아니라 non-robust feature가 존재
+* ML에서 모델은 useful을 기준으로 학습
+* 그러므로 adversarial attack에 취약하다 -> 즉 모델이 아니고 데이터에 문제가 있다는 점
+
 ## Attention is All you need
 
 Submit: Vaswani, Ashish. **NIPS** (2017)
