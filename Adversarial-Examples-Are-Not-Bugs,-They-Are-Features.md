@@ -37,7 +37,9 @@ paper: https://arxiv.org/abs/1905.02175
 - 데이터 안의 피쳐가 오직 robust feature가 useful하다면 일반적인 트레이닝 결과는 robust한 분류
 - 데이터 안의 피쳐가 오직 non-robust가 useful하다면 일반적인 트레이닝 결과는 non-robust한 분류
 
-## 실험
+## Experiments
+
+<img width="384" alt="스크린샷 2020-02-16 오후 6 12 16" src="https://user-images.githubusercontent.com/13168096/74602034-ed78b600-50e7-11ea-8f1c-ee34afff45e8.png">
 
 - 데이터셋
     - 원래 이미지
