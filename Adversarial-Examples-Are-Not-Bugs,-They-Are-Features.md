@@ -42,9 +42,9 @@ paper: https://arxiv.org/abs/1905.02175
 <img width="384" alt="스크린샷 2020-02-16 오후 6 12 16" src="https://user-images.githubusercontent.com/13168096/74602034-ed78b600-50e7-11ea-8f1c-ee34afff45e8.png">
 
 - 데이터셋
-    - 원래 이미지
-    - robust useful feature만으로 생성한 이미지
-    - non-robust useful feature만으로 생성한 이미지
+    - D: 원래 이미지
+    - D_R: robust useful feature만으로 생성한 이미지
+    - D_NR: non-robust useful feature만으로 생성한 이미지
 - 결과
     - non-robust feature만으로 생성한 이미지를 이용해, 일반적인 training을 하더라도 standard image의 accuracy는 높았음. 
     - 즉, 우리가 딥러닝 모델에 사용하는 feature 중에는 non-robust useful feature도 포함되어 있음을 알 수 있다.
