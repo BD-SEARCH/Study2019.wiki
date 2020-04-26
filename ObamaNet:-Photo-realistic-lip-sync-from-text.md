@@ -1,6 +1,6 @@
 Submit: Rithesh Kumar, Jose Sotelo, Kundan Kumar, Alexandre de Brebisson, Yoshua Bengio
 
-Paper: arXiv
+Paper: https://arxiv.org/abs/1801.01442
 
 ## abstract
 - text, audio -> video : higher dimensional signal
