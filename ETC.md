@@ -145,3 +145,13 @@ Paper: https://arxiv.org/abs/1805.12177
 - 현대 CNN 모델(vgg, resnet 등)은 stride 때문에 sampling 이론에 위배되어 이미지 변형에 취약하다는 점을 소개한 논문
 - 모델이 깊으면 깊을수록 이미지 변형(픽셀 shift 등)에 취약함. 그래서 픽셀을 하나만 움직여도 전혀 다른 class로 classification되기도 함
 - stride를 사용하는 한 학습 데이터를 증가시키더라도 불변성을 학습하지 못해서, 이미지 변형에 취약함
+
+## ObamaNet: Photo-realistic lip-sync from text
+
+Submit: Rithesh Kumar, Jose Sotelo, Kundan Kumar, Alexandre de Brebisson, Yoshua Bengio, *ArXiv* (2018)
+
+Paper: https://arxiv.org/abs/1801.01442
+
+- 텍스트를 및 사람 얼굴이 있는 영상을 입력으로 받아, 그 텍스트를 말하는 영상을 출력하는 모델
+- Char2Wav를 이용해 텍스트를 오디오를 바꾸고, Time-Delayed LSTM으로 Keypoint를 추출하여, Pix2Pix 기반의 U-net을 이용해 비디오 프레임을 생성한다.
+- keypoint 추출시 Time-Delayed LSTM을 쓴 이유: 말을 하기 전에 이미 입술이 움직이기 떄문
