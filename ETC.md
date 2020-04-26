@@ -146,7 +146,7 @@ Paper: https://arxiv.org/abs/1805.12177
 - 모델이 깊으면 깊을수록 이미지 변형(픽셀 shift 등)에 취약함. 그래서 픽셀을 하나만 움직여도 전혀 다른 class로 classification되기도 함
 - stride를 사용하는 한 학습 데이터를 증가시키더라도 불변성을 학습하지 못해서, 이미지 변형에 취약함
 
-## ObamaNet: Photo-realistic lip-sync from text
+## [[ObamaNet: Photo-realistic lip-sync from text]]
 
 Submit: Rithesh Kumar, Jose Sotelo, Kundan Kumar, Alexandre de Brebisson, Yoshua Bengio, *ArXiv* (2018)
 
