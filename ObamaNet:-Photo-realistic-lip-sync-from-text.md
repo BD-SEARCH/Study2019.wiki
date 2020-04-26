@@ -9,6 +9,9 @@ Paper: arXiv
 - 일반적인 유투브 비디오가 아니고 사람이 비디오의 한 가운데만 있음
 
 ## introduction
+
+![image](https://user-images.githubusercontent.com/22881216/80296095-35d0e600-87b3-11ea-8c01-0076b67887f0.png)
+
 - input, output
   - 인풋: 텍스트
   - 아웃풋: 비디오
@@ -29,10 +32,15 @@ Paper: arXiv
 - 이 논문의 특별한 점 : 각각의 모듈이 학습가능한 뉴럴 네트워크로 되어있음
 - 02, 03에 초점 (01도 중요하지만 text2speech는 다른데서 하는게 낫다.. 너무 할게많음??)
 
+![image](https://user-images.githubusercontent.com/13168096/80296181-b4c61e80-87b3-11ea-8916-b99bf4ece74f.png)
+
 - synthesizing obama : learning Lip Sync from Audio (2017)
 
 ## method
 ### Keypoint generation
+
+![image](https://user-images.githubusercontent.com/22881216/80296106-41241180-87b3-11ea-8884-1cb1b241d598.png)
+
 - input: audio features
   - vocoder frames extracted from 16kHz audio
   - WORLD vocoder 사용
@@ -52,7 +60,12 @@ Paper: arXiv
     - 그래서 future context를 더해줘야 한다 
     - output을 time delay해도 이 어플리케이션에서는 어느정도 됨
 
+![image](https://user-images.githubusercontent.com/13168096/80296196-dd4e1880-87b3-11ea-962c-77bb135f8853.png)
+
 ### video generation
+
+![image](https://user-images.githubusercontent.com/22881216/80296123-4f722d80-87b3-11ea-81aa-8ccd0882d540.png)
+
 - input
   - 아래 그림과 같이 인풋,아웃풋 페어가 있다
   - 얼굴 이미지가 있고 거기서 입 부분을 크롭 (bbox사용)
