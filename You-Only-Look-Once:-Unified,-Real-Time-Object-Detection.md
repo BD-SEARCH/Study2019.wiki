@@ -1,5 +1,7 @@
 # You Only Look Once: Unified, Real-Time Object Detection
 
+paper: https://www.cv-foundation.org/openaccess/content_cvpr_2016/html/Redmon_You_Only_Look_CVPR_2016_paper.html
+
 YOLO는 Faster R-CNN보다 성능은 조금 떨어지더라도 속도를 높이는 것이 목적
 
 - Object detection 문제를 regression 문제로 변환하여 해결
@@ -7,7 +9,7 @@ YOLO는 Faster R-CNN보다 성능은 조금 떨어지더라도 속도를 높이�
 - Real-time detection이 가능하다. (45 FPS)
     - 30FPS나 60FPS 정도를 만족하면 real-time으로 보는 것으로 보임
 
-### Object Detectionㄹ Regression PRoblem으로 보기
+### Object Detection을 Regression Problem으로 보기
 - Previous: classifier를 수행한 뒤에 detection을 한다.
 - YOLO: Single Regression Problem
     - 이미지 resize
