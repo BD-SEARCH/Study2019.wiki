@@ -114,3 +114,13 @@ paper: http://openaccess.thecvf.com/content_cvpr_2017/html/Carreira_Quo_Vadis_Ac
 - Kinetics: 400개 class에 대해서 최소 400개, 10초 이상의 비디오 클립이 있는 30만개 dataset 제안
 - pre-trained 2D Conv filter를 weight를 그대로 복사하여 time축으로 확장한 I3D 모델
 - Kinetics와 같이 큰 데이터셋을 이용한 transfer learning의 효과가 있었음.
+
+## [[You Only Look Once: Unified, Real Time Object Detection]]
+
+submit: Redmon, Joseph, *CVPR* (2016)
+
+Paper: https://www.cv-foundation.org/openaccess/content_cvpr_2016/html/Redmon_You_Only_Look_CVPR_2016_paper.html
+
+- Object detection 문제를 regression 문제로 변환하여 해결
+- 한 번의 Feedforward로 feature를 추출할 수 있다 : 이미지 일부만 보는 것이 아니라 Global Context를 본다.
+- Real-time detection이 가능하다. (45 FPS)
