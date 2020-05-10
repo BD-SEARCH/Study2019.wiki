@@ -1,4 +1,4 @@
-You Only Look Once: Unified, Real-Time Object Detection
+# You Only Look Once: Unified, Real-Time Object Detection
 
 YOLO는 Faster R-CNN보다 성능은 조금 떨어지더라도 속도를 높이는 것이 목적
 
@@ -7,14 +7,14 @@ YOLO는 Faster R-CNN보다 성능은 조금 떨어지더라도 속도를 높이�
 - Real-time detection이 가능하다. (45 FPS)
     - 30FPS나 60FPS 정도를 만족하면 real-time으로 보는 것으로 보임
 
-Object Detectionㄹ Regression PRoblem으로 보기
+### Object Detectionㄹ Regression PRoblem으로 보기
 - Previous: classifier를 수행한 뒤에 detection을 한다.
 - YOLO: Single Regression Problem
     - 이미지 resize
     - CNN
     - Non-max suppersion
 
-Unified Detection
+### Unified Detection
 ![image](https://user-images.githubusercontent.com/22881216/81489672-3db08000-92b3-11ea-80e1-6c58919fb181.png)
 
 - 이미지를 SxS gred로 나눈다.
