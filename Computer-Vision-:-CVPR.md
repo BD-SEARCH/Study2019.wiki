@@ -121,6 +121,8 @@ submit: Redmon, Joseph, *CVPR* (2016)
 
 Paper: https://www.cv-foundation.org/openaccess/content_cvpr_2016/html/Redmon_You_Only_Look_CVPR_2016_paper.html
 
+Git: https://github.com/qqwweee/keras-yolo3
+
 - Object detection 문제를 regression 문제로 변환하여 해결
 - 한 번의 Feedforward로 feature를 추출할 수 있다 : 이미지 일부만 보는 것이 아니라 Global Context를 본다.
 - Real-time detection이 가능하다. (45 FPS)
