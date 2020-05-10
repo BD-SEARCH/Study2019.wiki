@@ -23,19 +23,22 @@ YOLO는 Faster R-CNN보다 성능은 조금 떨어지더라도 속도를 높이�
 - 각 grid cell 별로 class 별 probability map을 구한다.
 - Grid 하나당 class에 대한 probability를 구한다.
 
-Network Desing: YOLO
+###Network Desing: YOLO
+
 ![image](https://user-images.githubusercontent.com/22881216/81489673-45702480-92b3-11ea-976f-276fe6ac5002.png)
 
 - GoogLeNet을 조금 변형하여 사용
 - Channel 수를 원래의 반으로 줄였다가 layer를 거쳐가면서 2배로 늘리는 Conv layer를 사용하고 있음
 - 24 layers
 
-YOLO-tiny
+### YOLO-tiny
+
 ![image](https://user-images.githubusercontent.com/22881216/81489676-4d2fc900-92b3-11ea-8cdb-ec057807c8e1.png)
 
 - YOLO에서 1x1 conv를 삭제
 
-Training
+### Training
+
 ![image](https://user-images.githubusercontent.com/22881216/81489677-528d1380-92b3-11ea-8deb-fc1e8e62dcb5.png)
 
 - Classify할 때 보통 Fully-connected layer를 몇 개 붙여서 하고 있는데..
@@ -46,14 +49,16 @@ Training
 ![image](https://user-images.githubusercontent.com/22881216/81489678-5751c780-92b3-11ea-92c2-4925b69534d8.png)
 
 
-tensor의 구조
+### tensor의 구조
+
 ![image](https://user-images.githubusercontent.com/22881216/81489681-646eb680-92b3-11ea-8b08-da1a11a36c2f.png)
 
 Bounding box 1 / bonding box 2 / 20 class에 대한 probability
 - 즉 grid마다 bounding box가 2개 있는 형태
 
 
-Loss Function
+### Loss Function
+
 ![image](https://user-images.githubusercontent.com/22881216/81489685-6a649780-92b3-11ea-8b73-ce09eb341ceb.png)
 
 - Cell 기준으로 classification을 했기 때문에 coordination에 대한 가중치를 10배 더 높게 주고 있음
@@ -61,11 +66,12 @@ Loss Function
 - Size가 큰 bounding box는 error값 변화가 적게, 작은 bounding box는 error 값 변화를 크게 함
 - 하나의 grid cell을 대표하는 bounding box는 하나만 두게끔 해서, 그 bounding box만 loss를 전달. 나머지는 다 지워버리면 되므로.
 
-Train
+### Train
+
 - 특이점: learning rate를 적게 했다가 한번 크게 했다가 다시 내리는 방식
     - Pretrained model 기반으로 학습하므로?
 
-Inference
+### Inference
 ![image](https://user-images.githubusercontent.com/22881216/81489687-7b150d80-92b3-11ea-9786-2111b6eae8d2.png)
 
 - Bounding box의 confidence와 class probability를 곱한다.
@@ -79,12 +85,12 @@ Inference
 - NMS를 이용해 불필요한 bounding box를 제거한다. (score를 0으로 set)
 - 이 과정을 각 class마다 모두 반복한다
 
-NMS(Non-Maximum Suppression)
+#### NMS(Non-Maximum Suppression)
 - 가장 높은 score의 bounding box를 기준으로 본다.
 - 가장 높은 score의 bounding box와, 그 bbox보다 score가 낮은 bbox의 IoU가 0.5 이상인 경우 --> 같은 물체라고 본다. 즉, score를 0으로 set. 이 과정을 계속 반복하다보면 불필요한 bounding box가 사라지게 된다.
 - 이 과정을 두 번째로 높은 score의 bounding box, 세 번째로 높은 score의 bounding box, .. 순으로 계속 수행한다.
 
-Limitation
+### Limitation
 - Grid보다 작은 size의 object 인식이 어려움
 - Bbox ratio가 다를 경우 잘 동작하지 못함
 
